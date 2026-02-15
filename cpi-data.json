@@ -1,0 +1,19 @@
+{
+  "last_updated": "2026-02-14T23:00:00.561209",
+  "source": "BLS API",
+  "national": {
+    "all_items": 325.252,
+    "core": 331.95,
+    "yoy_change": 2.39
+  },
+  "categories": {
+    "housing": { "value": 421.526, "yoy_change": 3.02 },
+    "food": { "value": 345.165, "yoy_change": 2.88 },
+    "transportation": { "value": 267.521, "yoy_change": -1.06 },
+    "medical": { "value": 590.169, "yoy_change": 3.19 },
+    "apparel": { "value": 130.685, "yoy_change": 1.73 },
+    "recreation": { "value": 143.627, "yoy_change": 2.55 },
+    "education": { "value": 146.883, "yoy_change": 0.55 },
+    "communication": { "value": 224.792, "yoy_change": 1.03 }
+  }
+}
